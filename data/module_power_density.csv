@@ -1,0 +1,13 @@
+year,module_efficiency_pct,watts_per_m2,watts_per_sqft,notes
+2014,16.0,160.0,14.86,Commercial mainstream c-Si; aligned to Fraunhofer ISE / CalLab trend era
+2015,16.5,165.0,15.33,Commercial mainstream c-Si
+2016,17.0,170.0,15.79,Commercial mainstream c-Si
+2017,17.5,175.0,16.26,Commercial mainstream c-Si
+2018,18.0,180.0,16.72,Commercial mainstream c-Si; PERC ramp
+2019,18.5,185.0,17.19,Commercial mainstream c-Si
+2020,19.2,192.0,17.84,Commercial mainstream c-Si; PERC dominant
+2021,20.0,200.0,18.58,Commercial mainstream mono-Si median ~Fraunhofer CalLab trend
+2022,20.5,205.0,19.05,Commercial mono-Si median ~20% in Fraunhofer CalLab (2022)
+2023,21.6,216.0,20.07,Fraunhofer ISE Photovoltaics Report: shipment-weighted avg Q4-2023
+2024,22.7,227.0,21.09,Fraunhofer ISE Photovoltaics Report: shipment-weighted avg Q4-2024
+2025,22.9,229.0,21.28,Near-term continuation of TOPCon/HJT mainstream mix
